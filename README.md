@@ -1,7 +1,8 @@
+
 # 🌸 Iris Flower Classification (ML Project)
 
 ## 📌 Overview
-This project predicts the species of an Iris flower using machine learning based on its measurements.
+- This project predicts the species of an Iris flower using machine learning based on its measurements.
 
 ## 🚀 Features
 - KNN Classification Model
@@ -22,6 +23,9 @@ This project predicts the species of an Iris flower using machine learning based
 
 ## 🖥️ Run Locally
 
-```bash
-pip install -r requirements.txt
-streamlit run app/app.py
+- pip install -r requirements.txt
+- streamlit run app/app.py
+
+# CodeAlpha_IrisClassification
+- Iris Flower Classification using Machine Learning (KNN) with Streamlit Web App
+
